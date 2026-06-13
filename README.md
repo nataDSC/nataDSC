@@ -27,14 +27,6 @@ I specialize in the layer where **systems engineering meets AI**: building relia
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
 
-### AI & Agents
-
-- 🤖 LLM Orchestration (LangChain, LangGraph)
-- 🔌 Model Context Protocol (MCP)
-- 🔍 RAG & Semantic Search (Redis, Vector DBs)
-- 🎙️ Real-time STT (Deepgram, Whisper)
-- 🛡️ PII Redaction & AI Safety Guardrails
-
 ### Cloud & DevOps
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
@@ -51,6 +43,14 @@ I specialize in the layer where **systems engineering meets AI**: building relia
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
 ![Datadog](https://img.shields.io/badge/datadog-%23632CA6.svg?style=for-the-badge&logo=datadog&logoColor=white)
+
+### AI & Agents
+
+- 🤖 LLM Orchestration (LangChain, LangGraph)
+- 🔌 Model Context Protocol (MCP)
+- 🔍 RAG & Semantic Search (Redis, Vector DBs)
+- 🎙️ Real-time STT (Deepgram, Whisper)
+- 🛡️ PII Redaction & AI Safety Guardrails
 
 ---
 
